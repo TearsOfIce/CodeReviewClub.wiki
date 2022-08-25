@@ -1,0 +1,1 @@
+As the final app will likely be self-hosted and in no way a publicly accessible webapp, the user management will be rudimentary. I guess that you wrote tons of login & register pages in your career, one more or one less will make no difference, I think.
