@@ -1,0 +1,1 @@
+You will have to find a right way to give the user a new password or even a new login should he forget one of them or both. Please find something a minimum secured, no quick & dirty hacks.
